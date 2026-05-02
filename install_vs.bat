@@ -1,0 +1,6 @@
+@echo off
+echo Downloading VS Build Tools...
+curl -sL https://aka.ms/vs/17/release/vs_buildtools.exe -o vs_buildtools.exe
+echo Installing C++ Build Tools Workload...
+vs_buildtools.exe --quiet --wait --norestart --nocache --installPath "%ProgramFiles(x86)%\Microsoft Visual Studio\2022\BuildTools" --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended
+echo Installation complete.
